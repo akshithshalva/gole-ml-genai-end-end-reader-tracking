@@ -1,0 +1,43 @@
+row_id,condition,expected_gole_value,predicted_gole_value,expected_pairs,predicted_pairs,exact_match,error_cause
+06-01,as_captured,3061036479637503,,30 61 03 64 79 63 75 03,,False,length_or_segmentation
+06-02,as_captured,074215433505,,07 42 15 43 35 05,,False,length_or_segmentation
+06-03,as_captured,670165743777153180,,67 01 65 74 37 77 15 31 80,,False,length_or_segmentation
+06-04,as_captured,058406103113,,05 84 06 10 31 13,,False,length_or_segmentation
+06-05,as_captured,314637631675,,31 46 37 63 16 75,,False,length_or_segmentation
+06-06,as_captured,208421973060012205,,20 84 21 97 30 60 01 22 05,,False,length_or_segmentation
+06-07,as_captured,06173472496222695196,,06 17 34 72 49 62 22 69 51 96,,False,length_or_segmentation
+06-08,as_captured,473103274434,,47 31 03 27 44 34,,False,length_or_segmentation
+06-09,as_captured,64112540851068,,64 11 25 40 85 10 68,,False,length_or_segmentation
+06-10,as_captured,3356,,33 56,,False,length_or_segmentation
+06-11,as_captured,8797426153350408,,87 97 42 61 53 35 04 08,,False,length_or_segmentation
+06-12,as_captured,075981496651,,07 59 81 49 66 51,,False,length_or_segmentation
+06-13,as_captured,109320869520,,10 93 20 86 95 20,,False,length_or_segmentation
+06-14,as_captured,0255636464,,02 55 63 64 64,,False,length_or_segmentation
+08-01,as_captured,8007422328990234,,80 07 42 23 28 99 02 34,,False,length_or_segmentation
+08-02,as_captured,0290335235801181,,02 90 33 52 35 80 11 81,,False,length_or_segmentation
+08-03,as_captured,4264,,42 64,,False,length_or_segmentation
+08-04,as_captured,20796280,,20 79 62 80,,False,length_or_segmentation
+08-05,as_captured,01561419187935964358,,01 56 14 19 18 79 35 96 43 58,,False,length_or_segmentation
+08-06,as_captured,099938,,09 99 38,,False,length_or_segmentation
+08-07,as_captured,1997,,19 97,,False,length_or_segmentation
+08-08,as_captured,042031028088,,04 20 31 02 80 88,,False,length_or_segmentation
+08-09,as_captured,08544558450538142887,,08 54 45 58 45 05 38 14 28 87,,False,length_or_segmentation
+08-10,as_captured,782058227829,,78 20 58 22 78 29,,False,length_or_segmentation
+08-11,as_captured,09810609,,09 81 06 09,,False,length_or_segmentation
+08-12,as_captured,010607912796,,01 06 07 91 27 96,,False,length_or_segmentation
+08-13,as_captured,05181098734576055612,,05 18 10 98 73 45 76 05 56 12,,False,length_or_segmentation
+08-14,as_captured,489780119179131042,,48 97 80 11 91 79 13 10 42,,False,length_or_segmentation
+10-01,as_captured,08405688161120,,08 40 56 88 16 11 20,,False,length_or_segmentation
+10-02,as_captured,790970576453109785,,79 09 70 57 64 53 10 97 85,,False,length_or_segmentation
+10-03,as_captured,853127440095514654,,85 31 27 44 00 95 51 46 54,,False,length_or_segmentation
+10-04,as_captured,0668895771202032,,06 68 89 57 71 20 20 32,,False,length_or_segmentation
+10-05,as_captured,09704525861990,,09 70 45 25 86 19 90,,False,length_or_segmentation
+10-06,as_captured,593687,,59 36 87,,False,length_or_segmentation
+10-07,as_captured,617688,,61 76 88,,False,length_or_segmentation
+10-08,as_captured,2215,,22 15,,False,length_or_segmentation
+10-09,as_captured,07330875,,07 33 08 75,,False,length_or_segmentation
+10-10,as_captured,044085209040,,04 40 85 20 90 40,,False,length_or_segmentation
+10-11,as_captured,14091617,,14 09 16 17,,False,length_or_segmentation
+10-12,as_captured,08073755332452,,08 07 37 55 33 24 52,,False,length_or_segmentation
+10-13,as_captured,135894,,13 58 94,,False,length_or_segmentation
+10-14,as_captured,6475,,64 75,,False,length_or_segmentation

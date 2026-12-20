@@ -1,0 +1,18 @@
+{
+  "test_images": 42,
+  "exact_matches": 0,
+  "whole_number_exact_match_rate": 0.0,
+  "whole_number_exact_match_percentage": 0.0,
+  "condition_evaluated": "as_captured",
+  "by_condition": {
+    "as_captured": {
+      "count": 42,
+      "exact_matches": 0,
+      "accuracy_percentage": 0.0
+    }
+  },
+  "error_counts": {
+    "length_or_segmentation": 42
+  },
+  "status": "MEASURED ON KAGGLE TEST SPLIT"
+}

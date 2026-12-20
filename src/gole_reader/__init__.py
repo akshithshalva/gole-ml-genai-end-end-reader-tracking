@@ -1,0 +1,1 @@
+"""Gole parcel label reader."""

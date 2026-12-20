@@ -1,0 +1,9 @@
+{
+  "name": "gole-ml-genai-end-end-reader-tracking",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"gole:vectors": "node src/node/gole_adapter.js vectors", "test:gole": "node src/node/gole_adapter.js selftest"},
+  "dependencies": {"@gole-number-system/gole-core": "1.0.0"},
+  "devDependencies": {}
+}

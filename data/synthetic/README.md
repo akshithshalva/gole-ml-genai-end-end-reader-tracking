@@ -1,0 +1,1 @@
+Synthetic labels and glyph crops are generated locally with `python scripts/generate_synthetic.py`. The unmodified official GoleStandard PUA TTF must be placed at `assets/GoleStandard.ttf` after reviewing the Gole Community Licence. Synthetic labels are not real-world accuracy evidence.
