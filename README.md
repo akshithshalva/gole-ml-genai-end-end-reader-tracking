@@ -6,6 +6,8 @@ A Python computer-vision pipeline for detecting a Gole tracking-number region on
 
 > Gole attribution: **Gole Number System™ by eSetu Solutions Pvt. Ltd. – https://esetu.in**
 
+![Sample validation contact sheet](reports/gole_validation_contact_sheet.png)
+
 ## What is included
 
 - Synthetic parcel-label generator: fictional address text, a separate synthetic barcode area, official-font Gole symbols, perspective warp, lighting variation, blur and noise.
@@ -31,7 +33,7 @@ Requirements: Python 3.10–3.12 recommended, Node.js 20+, npm, and optionally C
 
 ```bash
 # 1. Clone your GitHub repository
-# git clone https://github.com/<your-user>/gole-ml-genai-end-end-reader-tracking.git
+# git clone https://github.com/akshithshalva/gole-ml-genai-end-end-reader-tracking.git
 cd gole-ml-genai-end-end-reader-tracking
 
 # 2. Python environment (Windows PowerShell)
